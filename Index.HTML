@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Fashion Academy</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f8f8f8;
+            color:#333;
+        }
+
+        header{
+            background:#111;
+            color:white;
+            padding:20px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        .hero{
+            background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+            url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1");
+            background-size:cover;
+            background-position:center;
+            color:white;
+            text-align:center;
+            padding:120px 20px;
+        }
+
+        .hero h1{
+            font-size:48px;
+        }
+
+        .hero p{
+            margin:20px 0;
+            font-size:20px;
+        }
+
+        .btn{
+            background:#d4af37;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        section{
+            padding:60px 20px;
+            text-align:center;
+        }
+
+        .courses{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:30px;
+        }
+
+        .card{
+            background:white;
+            width:280px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 5px 15px rgba(0,0,0,.1);
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:768px){
+            header{
+                flex-direction:column;
+            }
+
+            nav{
+                margin-top:15px;
+            }
+
+            .hero h1{
+                font-size:35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Elite Fashion Academy</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Become a Professional Fashion Designer</h1>
+    <p>Learn Fashion Design, Sewing, Pattern Drafting & Styling.</p>
+
+    <a href="#" class="btn">Enroll Now</a>
+</section>
+
+<section>
+    <h2>Our Courses</h2>
+
+    <div class="courses">
+
+        <div class="card">
+            <h3>Fashion Design</h3>
+            <p>Master modern fashion illustration and garment creation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pattern Drafting</h3>
+            <p>Learn professional pattern making for perfect fitting outfits.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fashion Business</h3>
+            <p>Start and grow your own successful fashion brand.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Why Choose Us?</h2>
+
+    <p>
+        ✔ Experienced Instructors<br><br>
+        ✔ Practical Training<br><br>
+        ✔ Modern Equipment<br><br>
+        ✔ Certificate Upon Graduation
+    </p>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+
+    <p>Email: info@elitefashionacademy.com</p>
+    <p>Phone: +234
